@@ -12,10 +12,55 @@ June O'Leary Timeline
 }
 
 
-:: 1.30pm {"position":"650,200","size":"100,100"}
+:: 1:30pm {"position":"700,200","size":"100,100"}
+//(transition: "rumble")+(transition-time: 1s)[`*Ring Ring*`]//
+
+(after: 2s)+(align:"==>")+(box:"==XXX")+(transition: "fade")[$JuneColor[Hi, Mam! What's up?]]
+
+//(after: 4s)+(box:"XXX==")+(transition: "fade")[$MomColor[June my dear where are you right now, have you seen the news?!]]//
+
+(after: 7s)+(align:"==>")+(box:"==XXX")+(transition: "fade")[$JuneColor[Mom I’m fine, I’ve just gotten out of my Immunology lecture...what’s going on?]]
+
+//(after: 12s)+(box:"XXX==")+(transition: "fade")[$MomColor[Oh, it’s just awful, some man is after attacking a bunch of people and children at a school! Apparently a child was rushed to the hospital, it is just terrible June.]]//
+
+//(after: 18s)+(box:"XXX==")+(transition: "fade")[$MomColor[It is just horrendous on what has happened to this country, can’t even go out anymore without watching your back!
+June dear please get the next bus home; I can’t stand it having you up there right now.]]//
+
+(after: 23s)+(align:"==>")+(box:"==XXX")+(transition: "fade")[$JuneColor[Mom I’m fine, besides I just have one more class before I can get the bus home and I really can’t miss this one.]]
+
+//(after: 28s)+(box:"XXX==")+(transition: "fade")[$MomColor[Honey, your father is on a job right now in the city I can ring him to come collect you.]]//
+
+(after: 31s)+(align:"==>")+(box:"==XXX")+(transition: "fade")[$JuneColor[Please don’t do that, I promise as soon as class is over, I’ll get on the Luas and stay in Busaras, they have security in there you know!]]
+
+//(after: 35s)+(box:"XXX==")+(transition: "fade")[$MomColor[Fine but you better call me as soon as you get to your bus, it’s just too dangerous up there I told you that you should’ve went to SETU!]]//
+
+(after: 40s)+(align:"==>")+(box:"==XXX")+(transition: "fade")[$JuneColor[Nuh uh! I’m not going to listen to your protests right now, I hear enough debates in my classes as is. Look I’ve got to go but I’ll text you when I get on the Luas, okay? I love you, see you soon!]]
+
+//(after: 46s)+(box:"XXX==")+(transition: "fade")[$MomColor[I love you too dear...(after: 48s)[(transition: "fade")[stay safe.]]]]//
+
+
+(t8n:"fade")+(t8n-delay:50s)+(align: "=><=")[ [[She hangs up]] ]
+
+
+
+:: She hangs up {"position":"700,350","size":"100,100"}
 
 
 
 :: Start {"position":"500,200","size":"100,100"}
+#(align:"=><=")+(box:"=XXX=")[The Riot]
+On the 23rd of November, 2023, a huge riot broke out in Dublin which lead to various horrific acts of arson, assaults, vandalism and looting throughout the city centre.
 
-[[1.30pm]]
+(after: 2s)[(transition: "fade")[This fictional narrative will take you through the real-life timeline of events that happened throughout the day; what caused the riot, the events that led up to it, and the events that took place that evening.]]
+
+(after: 4s)[(transition: "fade")[You will play as $JuneColor[June O'Leary], a 22-year-old college student attending TUD Grangegorman.]]
+
+(t8n:"fade")+(t8n-delay:1s)[ [[1:30pm]] ]
+
+
+
+(set: $JuneColor to (text-colour: #40D0E3))
+ <!--For whenever June is speaking-->
+ 
+ (set: $MomColor to (text-colour: #E34098))
+ <!--For whenever June is speaking-->
