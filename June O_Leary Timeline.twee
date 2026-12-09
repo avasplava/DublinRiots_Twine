@@ -8,11 +8,16 @@ June O'Leary Timeline
   "format": "Harlowe",
   "format-version": "3.3.9",
   "start": "Start",
+  "tag-colors": {
+    "1:30pm": "yellow"
+  },
   "zoom": 1
 }
 
 
-:: 1:30pm {"position":"700,200","size":"100,100"}
+:: 1:30pm [1:30pm] {"position":"700,200","size":"100,100"}
+
+
 //(transition: "rumble")+(transition-time: 1s)[`*Ring Ring*`]//
 
 (after: 2s)+(align:"==>")+(box:"==XXX")+(transition: "fade")[$JuneColor[Hi, Mam! What's up?]]
@@ -42,7 +47,6 @@ June dear please get the next bus home; I can’t stand it having you up there r
 (t8n:"fade")+(t8n-delay:50s)+(align: "=><=")[ [[She hangs up]] ]
 
 
-
 :: She hangs up {"position":"700,350","size":"100,100"}
 
 
@@ -64,3 +68,13 @@ On the 23rd of November, 2023, a huge riot broke out in Dublin which lead to var
  
  (set: $MomColor to (text-colour: #E34098))
  <!--For whenever June is speaking-->
+
+
+:: StoryStylesheet [stylesheet]
+tw-story[tags~= "1:30pm"] {
+  background-image:url("https://i.imgur.com/1TsDXdf.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: round;
+  background-attachment: fixed;
+}
