@@ -12,7 +12,8 @@ June O'Leary Timeline
     "1:30pm": "yellow",
     "Stall": "green",
     "Class": "red",
-    "Luas": "orange"
+    "Luas": "orange",
+    "Phone": "blue"
   },
   "zoom": 1
 }
@@ -104,6 +105,10 @@ problem solved!]
 
 
 
+:: Open {"position":"1300,300","size":"100,100"}
+
+
+
 :: She hangs up [1:30pm] {"position":"700,350","size":"100,100"}
 (bg: black)[13:37] <!--Time yippeeee-->
 (align:"=><=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[You rise from your seat, attempting to relax your shoulders and head towards your next class.]
@@ -155,8 +160,28 @@ On the 23rd of November, 2023, a huge riot broke out in Dublin which lead to var
  <!--For a later choice-->
 
 
-:: Twitter Plan {"position":"1100,450","size":"100,100"}
-(bg: black)[16:45] <!--Time yippeeee-->
+:: Twitter Plan [Phone] {"position":"1100,450","size":"100,100"}
+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #1B1B1C)+(transition: "fade")[The murmur of the passengers dies down as you retreat from the tram, your skin becoming enveloped by the frigid air.]
+
+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #1B1B1C)+(transition: "fade")[You duck into a nearby shop and reach for your phone to check the time.
+The bus won't be leaving for at least another thirty minutes, so you take a breather and catch up on some missed messages.]
+
+
+(after: 1s)+(text-color: black)+(align: "=><=")+(box: "==X==", 15)+(border: "ridge")+(border-size: 8)+(border-color: black)+(bg: white)+(transition: "fade")[(text-size: 2)[16:45]
+(text-size: 0.8)[Thu, 23 November]
+
+
+
+
+
+
+
+(text-size: 0.6)+(text-style: "fade-in-out")[5 New Messages!]
+
+(text-size: 0.7)[ [[Open]] ]]
+
+<!--Queue the scrolling text soon!-->
+
 
 
 :: Wait with Jan [Stall] {"position":"900,350","size":"100,100"}
@@ -204,6 +229,14 @@ tw-story[tags~="Class"] {
 
 tw-story[tags~="Luas"] {
   background-image:url("https://i.imgur.com/eLWOJxG.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: repeat;
+  background-attachment: fixed;
+}
+
+tw-story[tags~="Phone"] {
+  background-image:url("https://i.imgur.com/vJBJWMv.png");
   background-size: contain;
   background-position: center;
   background-repeat: repeat;

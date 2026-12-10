@@ -46,6 +46,14 @@ tw-story[tags~="Luas"] {
   background-attachment: fixed;
 }
 
+tw-story[tags~="Phone"] {
+  background-image:url("https://i.imgur.com/vJBJWMv.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: repeat;
+  background-attachment: fixed;
+}
+
 tw-link{
   color: pink;
   font-size: 25px;
@@ -53,7 +61,7 @@ tw-link{
 
 tw-sidebar{
   color: #FFFFFF;
-}</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-tag name="1:30pm" color="yellow"></tw-tag><tw-tag name="Stall" color="green"></tw-tag><tw-tag name="Class" color="red"></tw-tag><tw-tag name="Luas" color="orange"></tw-tag><tw-passagedata pid="1" name="1:30pm" tags="1:30pm" position="700,200" size="100,100">(bg: black)[13:30] &lt;!--Time yippeeee--&gt;
+}</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-tag name="1:30pm" color="yellow"></tw-tag><tw-tag name="Stall" color="green"></tw-tag><tw-tag name="Class" color="red"></tw-tag><tw-tag name="Luas" color="orange"></tw-tag><tw-tag name="Phone" color="blue"></tw-tag><tw-passagedata pid="1" name="1:30pm" tags="1:30pm" position="700,200" size="100,100">(bg: black)[13:30] &lt;!--Time yippeeee--&gt;
 //(align:&quot;=&gt;&lt;=&quot;)+(transition: &quot;rumble&quot;)+(transition-time: 1s)[`*Ring Ring*`]//
 
 (after: 2s)+(align:&quot;==&gt;&quot;)+(box:&quot;==XXX&quot;)+(corner-radius: 25)+(border: &quot;solid&quot;)+(border-size: 8)+(border-color: white)+(bg: #407EE3)+(transition: &quot;fade&quot;)[$JuneColor[Hi, Mam! What&#39;s up?]]
@@ -179,7 +187,27 @@ problem solved!]
 (after: 20s)+(align:&quot;=&gt;&lt;=&quot;)+(border: &quot;double&quot;)+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: &quot;fade&quot;)[Just as soon as you start to decompress properly, the Luas rattles and begins to reverse up Parnell Street, allowing everyone on board to disembark just past the Rotunda Hospital.]
 
 (after: 1s)+(align: &quot;=&gt;&lt;=&quot;)+(border: &quot;double&quot;)+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: &quot;fade&quot;)[[[You slink past a group of people and escape the Luas. -&gt;Twitter Plan]]]
-</tw-passagedata><tw-passagedata pid="7" name="Twitter Plan" tags="" position="1100,450" size="100,100">(bg: black)[16:45] &lt;!--Time yippeeee--&gt;</tw-passagedata></tw-storydata>
+</tw-passagedata><tw-passagedata pid="7" name="Twitter Plan" tags="Phone" position="1100,450" size="100,100">(border: &quot;double&quot;)+(border-size: 4)+(border-color: grey)+(bg: #1B1B1C)+(transition: &quot;fade&quot;)[The murmur of the passengers dies down as you retreat from the tram, your skin becoming enveloped by the frigid air.]
+
+(border: &quot;double&quot;)+(border-size: 4)+(border-color: grey)+(bg: #1B1B1C)+(transition: &quot;fade&quot;)[You duck into a nearby shop and reach for your phone to check the time.
+The bus won&#39;t be leaving for at least another thirty minutes, so you take a breather and catch up on some missed messages.]
+
+
+(after: 1s)+(text-color: black)+(align: &quot;=&gt;&lt;=&quot;)+(box: &quot;==X==&quot;, 15)+(border: &quot;ridge&quot;)+(border-size: 8)+(border-color: black)+(bg: white)+(transition: &quot;fade&quot;)[(text-size: 2)[16:45]
+(text-size: 0.8)[Thu, 23 November]
+
+
+
+
+
+
+
+(text-size: 0.6)+(text-style: &quot;fade-in-out&quot;)[5 New Messages!]
+
+(text-size: 0.7)[ [[Open]] ]]
+
+&lt;!--Queue the scrolling text soon!--&gt;
+</tw-passagedata><tw-passagedata pid="8" name="Open" tags="" position="1300,300" size="100,100"></tw-passagedata></tw-storydata>
 <script title="Twine engine code" data-main="harlowe">(function(){"use strict";
 var require,define;!function(){var e={},r={};require=function(i){var n=e[i];return n&&(r[i]=n[1].apply(void 0,n[0].map(require)),e[i]=void 0),r[i]},(define=function(r,i,n){if("function"==typeof r)return r();e[r]=[i,n]}).amd=!0}();/*!
  * https://github.com/paulmillr/es6-shim
