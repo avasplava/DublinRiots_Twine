@@ -13,13 +13,20 @@ June O'Leary Timeline
     "Stall": "green",
     "Class": "red",
     "Luas": "orange",
-    "Phone": "blue"
+    "Phone": "blue",
+    "Moore": "green",
+    "6:20": "blue",
+    "End": "purple",
+    "Car": "red",
+    "LuasFire": "red",
+    "Foot": "yellow",
+    "Bus": "purple"
   },
   "zoom": 1
 }
 
 
-:: \ 5:00 {"position":"1300,500","size":"100,100"}
+:: \ 5:00 [Moore] {"position":"1300,500","size":"100,100"}
 (bg: black)[17:00] <!--Time yippeeee-->
 
 (align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[The drumming in your chest becomes so intense you can feel it thumping in your ears.]
@@ -34,9 +41,21 @@ June O'Leary Timeline
 (after: 28s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[Anti-immigration demonstrators have already gathered at Parnell Street and are slowly making their way down O'Connell Street.
 The Gardai have started to set up more cordons and blockades, so you decide that it's best to turn back and wait it out.]
 
+(after: 33s)+(align: "=><=")+(bg: black)+(transition: "fade")[[[You step into Gino's and wait for the crowd to settle down ->5:42pm]]]
 
-(after: 1s)+(align: "=><=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[[[You slink past a group of people and escape the Luas. ->5:42pm]]]
 
+:: \ BusFire [Bus] {"position":"2000,1300","size":"100,100"}
+(bg: black)[19:50] <!--Time yippeeee-->
+
+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[You look over to where Jan was pointing to and see a Dublin bus completely engulfed in flames.]
+
+(after: 4s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[The bus is actively melting from the intense heat of the flames, thankfully you don't see anyone inside, but you hope that the driver is safe.]
+
+(after: 10s)+(align:"==>")+(box: "===XXX")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #407EE3)+(transition: "fade")[$JuneColor[Let's just run through Abbey Street, if we're fast enough we should make the eight bus!]]
+
+(after: 14s)+(box:"XXX===")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #AEEB7C)+(transition: "fade")[$JanColor[I'm right behind you, can't wait to sit down.]]
+
+(t8n:"fade")+(t8n-delay: 17s)+(align: "=><=")[ [[You both start to run ->Busaras]] ]
 
 
 :: 1:30pm [1:30pm] {"position":"700,200","size":"100,100"}
@@ -68,11 +87,171 @@ I love you, see you soon!]]
 //(after: 46s)+(box:"XXX==")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #6E2425)+(transition: "fade")[$MomColor[I love you too dear...(after: 48s)[(transition: "fade")[stay safe.]]]]//
 
 
-(t8n:"fade")+(t8n-delay:1s)+(align: "=><=")[ [[She hangs up]] ]
+(t8n:"fade")+(t8n-delay:51s)+(align: "=><=")[ [[She hangs up]] ]
 
 
-:: 5:42pm {"position":"1400,700","size":"100,100"}
+:: 5:42pm {"position":"1300,700","size":"100,100"}
+(bg: black)[17:42] <!--Time yippeeee-->
 
+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[After waiting for over twenty minutes, you try to see if you can amend your bus ticket.]
+
+//(after: 4s)+(align:"=><=")+(transition: "rumble")+(transition-time: 1s)[`*Ring Ring*`]//
+
+(after: 7s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[It's your mother...]
+
+(after: 10s)+(align:"==>")+(box:"==XXX")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #407EE3)+(transition: "fade")[$JuneColor[Hi $MomColor[Mam], is everythi-]]
+
+//(after: 11s)+(box:"XXX==")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #6E2425)+(transition: "fade")+(text-style: "rumble")[$MomColor[WHERE THE HELL ARE YOU!!??!?!]]//
+//(after: 12s)+(box:"XXX==")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #6E2425)+(transition: "fade")[$MomColor[IM LOOKING ON THE NEWS, PEOPLE ARE BEING ATTACKED, A GARDA WAS JUST PUNCHED WHERE ARE YOU, WHY HAVEN'T YOU MESSAGED ME? ARE YOU OKAY?]]//
+
+(after: 17s)+(align:"==>")+(box:"==XXX")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #407EE3)+(transition: "fade")[$JuneColor[$MomColor[Mom] I'm sososo sorry I never got a chance to call you, I've been trying to get to my bus but (text-style: "shudder")[there's so many people.]]]
+
+//(after: 20s)+(box:"XXX==")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #6E2425)+(transition: "fade")[$MomColor[Oh my sweet angel, I knew you should've came home earlier. I'm just glad that you're safe.]]//
+
+//(after: 24s)+(box:"XXX==")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #6E2425)+(transition: "fade")[$MomColor[Are you with anyone?]]//
+
+(after: 26s)+(align:"==>")+(box:"==XXX")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #407EE3)+(transition: "fade")+(text-style: "shudder")[$JuneColor[No I'm on my own I'm freaking out right now, I just want to go home.]]
+
+//(after: 30s)+(box:"XXX==")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #6E2425)+(transition: "fade")[$MomColor[$JuneColor[June] you can come home, if you just keep going through the edges of the crowd you'll be okay]]//
+//(after: 34s)+(box:"XXX==")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #6E2425)+(transition: "fade")[$MomColor[It's not someone like you that they're mad at...]]//
+
+(after: 36s)+(align:"==>")+(box:"==XXX")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #407EE3)+(transition: "fade")[$JuneColor[Ugh this is such bullshit, it's just an excuse for them to be violent.
+I can be brave.]]
+
+//(after: 39s)+(box:"XXX==")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #6E2425)+(transition: "fade")[$MomColor[You are brave $JuneColor[June], just please be careful don't get involved in anything.
+Go straight to the bus.]]//
+
+(after: 43s)+(align:"==>")+(box:"==XXX")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #407EE3)+(transition: "fade")[$JuneColor[Okay...I love you.]]
+
+//(after: 45s)+(box:"XXX==")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #6E2425)+(transition: "fade")[$MomColor[Don't freak me out even more $JuneColor[June]! I love you too...CALL ME!]]//
+
+
+(t8n:"fade")+(t8n-delay: 50s)+(align: "=><=")[ [[You hang up ->6:20pm]] ]
+
+
+
+:: 6:20pm [6:20] {"position":"1100,800","size":"100,100"}
+(bg: black)[18:20] <!--Time yippeeee-->
+
+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[You gather the courage to squeeze between the crowds of rioters, the whistles of fireworks zipping away in the distance.]
+
+(after: 5s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[Just as you reach the Spire, you recognise the sound of someone shouting for help.]
+
+(after: 9s)+(align:"=><=")+(box: "=X=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[It's $JanColor[Jan].]
+
+(after: 12s)+(align:"=><=")+(box: "=XXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[You know you should just get home as soon as possible, but what if something's happened... ]
+
+(t8n:"fade")+(t8n-delay:15s)[ [[Find Jan]] ]
+
+(t8n:"fade")+(t8n-delay:15s)[ [[Go to the bus]] ]
+
+
+:: 7:00pm [Car] {"position":"1400,1000","size":"100,100"}
+(bg: black)[18:54] <!--Time yippeeee-->
+
+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[You both make it to the top of O'Connell Street and as you turn the corner to scan the area, a frightening sight awaits you.]
+
+(after: 4s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[The choking smell of burning oil and rubber reached you before you turned the corner. The smoke surrounding the Garda car is dense, flickers of what appears to be scorched cardboard fly from the shattered windows like fireflies, curling upwards before vanishing.]
+
+(after: 14s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[The whoops of masked people mix with the sharp crackles of the fire as it slowly engulfs the car in bright, hot orange flames. The scorched metal exposed as the paint melts and peels off the exterior.]
+
+(align: "=><=")+(t8n:"fade")+(t8n-delay: 20s)[ [[You turn back ->Phone]] ]
+
+
+:: Busaras {"position":"2200,1200","size":"100,100"}
+(bg: black)[20:25] <!--Time yippeeee-->
+
+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[You just about make it to the bus, not the best of runners...]
+
+(if: $JanPhone is true)[(after: 4s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[You both go up and explain how you were held up by the riot, and the driver lets you on with your old tickets.]]
+
+(else:)[(after: 4s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[You explain the situation and the driver lets you on with your ticket, you offer to pay for Jans ticket, but the driver lets you away with it.]]
+
+(after: 10s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[Collapsing onto your seats, you both take a big breath and sigh with relief.]
+
+(t8n:"fade")+(t8n-delay: 15s)+(align: "=><=")[ [[You rest your eyes... ->Home]] ]
+
+
+:: End {"position":"2400,1400","size":"100,100"}
+(bg: black)[22:48] <!--Time yippeeee-->
+(enchant:?passage,(text-colour: white)+(bg: #242324))
+
+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[You've finally gotten into bed after preparing $JanColor[Jan's] bed; they passed out as soon as their head hit the pillow, so you decided to check the news before going to sleep.]
+
+//(text-size: 0.7)[21:39]// 
+&ensp;Tweeter `(Shared by Skye - Girl check out this loser -laughing emoji- -skull emoji-)`:
+&emsp;Broooo, they just hit up the Bike Rental shop, free wheels anyone LOL #viral #UpTheIrish #Vinted
+
+
+//(text-size: 0.7)[22:13]// 
+&ensp;Mammy:
+&emsp;The Garda Public Order unit have taken back control, thank God. This world has gone crazy, dear.
+
+
+//(text-size: 0.7)[22:34]// 
+&ensp;BreakingNews:
+&emsp;Thirty-four arrests have been made in connection with violent scenes in Dublin city centre overnight.
+&emsp;Rioting broke out in the aftermath of a knife attack at Parnell Square which left five people injured,
+&emsp;including three young children.
+
+(align: "=><=")[[I think it's my bedtime now.]]
+
+
+:: Failed {"position":"1700,1200","size":"100,100"}
+(bg: black)[19:09] <!--Time yippeeee-->
+(set: $JanPhone to false)
+
+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[The man shoulders you, knocking you back and takes off with Jans phone. Great.
+He celebrates as he runs back to his electrical scooter and zooms off.]
+
+(after: 5s)+(box:"XXX===")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #AEEB7C)+(transition: "fade")[$JanColor[Little bastard! Ugh how am I going to get home...]]
+
+(after: 8s)+(align:"==>")+(box: "===XXX")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #407EE3)+(transition: "fade")[$JuneColor[You don't be worrying about that, I wasn't going to let you go back to Finglas anyway it's too dangerous. I can set up a matteress on my bedroom floor.]]
+
+(after: 12s)+(box:"XXX===")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #AEEB7C)+(transition: "fade")[$JanColor[Oh are you sure? I mean yeah I don't really want to walk back through all of this...thanks!]]
+
+(after: 15s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[You both run off and blend back into a small group of bystanders recording the [[flames and destruction. ->Luas Fire]]]
+
+
+:: Find Jan [6:20] {"position":"1200,1000","size":"100,100"}
+(bg: black)[18:30] <!--Time yippeeee-->
+
+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[You can't just leave them alone, especially in this mess.]
+
+(after: 3s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[It's hard to follow the sound of their voice over the shouting and shattering sounds of Garda cars being attacked, but you eventually see $JanColor[Jan] huddled in a corner at the side of the GPO.]
+
+(after: 7s)+(align:"==>")+(box: "===XXX")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #407EE3)+(transition: "fade")[$JuneColor[$JanColor[Jan]! Thank goodness I found you, are you okay, are you hurt?]]
+
+(after: 10s)+(box:"XXX===")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #AEEB7C)+(transition: "fade")[$JanColor[Oh my god $JuneColor[June] I didn't know you were still in Dublin; I'm okay just scrapped myself a bit from getting shoved by the stampede rushing the Gardaí.]]
+
+(after: 15s)+(box:"XXX===")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #AEEB7C)+(transition: "fade")[$JanColor[I lost my phone and I have no money to get a bus back to Finglas, heard that a refugee centre got petrol bombed, (text-style: "shudder")[hate] this place so much.]]
+
+(after: 19s)+(align:"==>")+(box: "===XXX")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #407EE3)+(transition: "fade")[$JuneColor[Don't panic we can try look around, where did you fall it might've fell out your pocket?]]
+
+(after: 23s)+(box:"XXX===")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #AEEB7C)+(transition: "fade")[$JanColor[Em...I think it was around the top of Parnell Street, just around the corner of where Fibber Magees is!]]
+
+(after: 26s)+(align:"==>")+(box: "===XXX")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #407EE3)+(transition: "fade")[$JuneColor[Right let's get a move on then, stay close it's getting much brutal out [[here ->7:00pm]].]]
+
+
+:: Footlocker [Foot] {"position":"1800,1400","size":"100,100"}
+(bg: black)[19:39] <!--Time yippeeee-->
+
+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[You plan to walk all the way down O'Connell Street to walk along the quay to avoid any more trouble.]
+
+(after: 4s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[That hope is very short lived as you witness the Foot Locker is being broken into, groups of people are rushing in and coming out with arms full of clothes and shoes.]
+
+(after: 9s)+(box:"XXX===")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #AEEB7C)+(transition: "fade")[$JanColor[So much very a peaceful protest huh? Oh my god $JuneColor[June] [[look! -> BusFire]]]]
+
+
+:: Go to the bus [End] {"position":"900,800","size":"100,100"}
+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[I'm sure they'll be okay. Besides, they live up in Finglas so they know their way around?]
+
+(after: 5s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[You make your way towards the bus and get to your seat.]
+
+(after: 9s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[Half way through the ride, you get a phone call from $JanColor[Jan's] mother...she's asking if you know where they are as they aren't answering their phone...]
+
+(after: 15s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[You got the MEANIE ENDING, you're so mean how could you leave them behind omg.
+I'm sickened.]
 
 
 :: Head to class [Class] {"position":"650,550","size":"100,100"}
@@ -90,7 +269,38 @@ problem solved!]
 
 (after: 34s)+(align:"=><=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")+(text-style: "shudder")[You're not quite fond of sitting here anymore...]
 
-(after: 1s)+(align: "=><=")+(bg: black)[[[The lecturer arrives and the class quietens down, class commences ->Luas]]]
+(after: 36s)+(align: "=><=")+(bg: black)[[[The lecturer arrives and the class quietens down, class commences ->Luas]]]
+
+
+:: Home {"position":"2400,1200","size":"100,100"}
+(bg: black)[21:18] <!--Time yippeeee-->
+//(align:"=><=")+(transition: "rumble")+(transition-time: 1s)[`*Ring Ring*`]//
+
+//(after: 3s)+(box:"XXX==")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #6E2425)+(transition: "fade")[$MomColor[$JuneColor[June]! Thank goodness, I was afraid after not hearing anything!]]//
+
+(after: 8s)+(align:"==>")+(box:"==XXX")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #407EE3)+(transition: "fade")[$JuneColor[Hi $MomColor[Mam], me and $JanColor[Jan] are on the bus home now. I think we're just halfway there, I'm only after waking up there now.]]
+
+(after: 14s)+(align:"==>")+(box:"==XXX")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #407EE3)+(transition: "fade")[$JuneColor[How are you doing, is everyone okay?]]
+
+//(after: 16s)+(box:"XXX==")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #6E2425)+(transition: "fade")[$MomColor[Oh don't you be worrying dear, we're all in the house, your father only got back an hour ago.]]//
+
+//(after: 19s)+(box:"XXX==")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #6E2425)+(transition: "fade")[$MomColor[Your brother keeps asking where you were, had to keep distracting him. He worries about you too!]]//
+
+(after: 23s)+(align:"==>")+(box:"==XXX")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #407EE3)+(transition: "fade")[$JuneColor[I know I know, hahaha. I'm sorry about earlier but I'll be home soon! I'll try get some more sleep before our stop, I love you!]]
+
+//(after: 27s)+(box:"XXX==")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #6E2425)+(transition: "fade")[$MomColor[I love you too dear, I'll see the both of yous soon! Bye bye bye...]]//
+
+(t8n:"fade")+(t8n-delay: 30s)+(align: "=><=")[ [[You hang up ->End]] ]
+
+
+:: I think it's my bedtime now. {"position":"2600,1400","size":"100,100"}
+
+
+
+
+##(align: "=><=")[FIN]
+
+
 
 
 :: Luas [Luas] {"position":"900,525","size":"100,100"}
@@ -103,7 +313,35 @@ problem solved!]
 
 (after: 20s)+(align:"=><=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[Just as soon as you start to decompress properly, the Luas rattles and begins to reverse up Parnell Street, allowing everyone on board to disembark just past the Rotunda Hospital.]
 
-(after: 1s)+(align: "=><=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[[[You slink past a group of people and escape the Luas. ->Twitter Plan]]]
+(after: 26s)+(align: "=><=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[[[You slink past a group of people and escape the Luas. ->Twitter Plan]]]
+
+
+:: Luas Fire [LuasFire] {"position":"1600,1400","size":"100,100"}
+(bg: black)[19:17] <!--Time yippeeee-->
+
+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[The scenes are getting worse by the second, another garda car was set on fire, buses are being targeted as well, making you nervous for if you can make it home at all tonight.]
+
+(after: 8s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[A large gathering of people has migrated towards the O'Connell Luas stop, maybe the trams are running again...]
+
+(after: 13s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[As you get closer, you realise that the flames are coming from the parked Luas. The doors are smashed open with shards of glass all over the ground.
+Nearby hotels are being targeted too, the windows being smashed to pieces as the rioters become increasingly aggressive.]
+
+(t8n:"fade")+(t8n-delay: 20s)+(align: "=><=")[ [[Sick of this ->Footlocker]] ]
+
+
+:: Phone {"position":"1600,1000","size":"100,100"}
+(bg: black)[19:07] <!--Time yippeeee-->
+
+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[Searching the surrounding area for $JanColor[Jans] phone, you start to give up until you see a purple sparkly object in front of a light post. Maybe that's it!]
+
+(after: 5s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[As you run up to go pick up the phone, you notice out of the corner of your eye that a masked man is also running up to the phone.]
+
+(after: 9s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[You both reach the phone at the same time, but the phone is in both the man and your grasp. He starts grunting, shouting abuse at you to let go.]
+
+(after: 13s)[(if: $AlarmObtained is true)[ [[Use alarm]] ]]
+
+(after: 13s)[(else:)[(go-to: "Failed")]]
+
 
 
 :: She hangs up [1:30pm] {"position":"700,350","size":"100,100"}
@@ -113,7 +351,6 @@ problem solved!]
 They notice you and start flailing their arm in the air, calling you over.]
  
 (after: 10s)+(box:"XX===")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #AEEB7C)+(transition: "fade")[$JanColor[June! Over here!]]
-
 
 (after: 14s)+(align:"=><=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[As you approach $JanColor[Jan], you are able to read the banner that is hung above the stand - "Be Aware!"
 There are two workers stood at the stand, talking to other students as they hand out pamplets and bags.]
@@ -126,9 +363,9 @@ There are two workers stood at the stand, talking to other students as they hand
 Do you want to wait with me to get a bag?]]
 
 
-(t8n:"fade")+(t8n-delay:1s)[ [[Wait with Jan]] ]
+(t8n:"fade")+(t8n-delay:35s)[ [[Wait with Jan]] ]
 
-(t8n:"fade")+(t8n-delay:1s)[ [[Head to class]] ]
+(t8n:"fade")+(t8n-delay:35s)[ [[Head to class]] ]
 
 
 :: Start {"position":"500,200","size":"100,100"}
@@ -139,7 +376,7 @@ On the 23rd of November, 2023, a huge riot broke out in Dublin which lead to var
 
 (after: 4s)[(transition: "fade")[You will play as $JuneColor[June O'Leary], a 22-year-old college student attending TUD Grangegorman.]]
 
-(t8n:"fade")+(t8n-delay:1s)[ [[1:30pm]] ]
+(t8n:"fade")+(t8n-delay:6s)[ [[1:30pm]] ]
 
 
 (set: $JuneColor to (text-colour: #40D0E3))
@@ -153,6 +390,9 @@ On the 23rd of November, 2023, a huge riot broke out in Dublin which lead to var
  
  (set: $AlarmObtained to false)
  <!--For a later choice-->
+ 
+ (set: $JanPhone to false)
+ <!--For a later scenario-->
 
 
 :: Twitter Plan [Phone] {"position":"1100,500","size":"100,100"}
@@ -162,7 +402,7 @@ On the 23rd of November, 2023, a huge riot broke out in Dublin which lead to var
 The bus won't be leaving for at least another thirty minutes, so you take a breather and catch up on some missed messages.]
 
 
-(after: 1s)+(text-color: black)+(align: "=><=")+(box: "==X==", 11)+(border: "ridge")+(border-size: 8)+(border-color: black)+(bg: white)+(transition: "fade")[(text-size: 2)[16:45]
+(after: 5s)+(text-color: black)+(align: "=><=")+(box: "==X==", 11)+(border: "ridge")+(border-size: 8)+(border-color: black)+(bg: white)+(transition: "fade")[(text-size: 2)[16:45]
 (text-size: 0.8)[Thu, 23 November]
 
 
@@ -212,6 +452,23 @@ The bus won't be leaving for at least another thirty minutes, so you take a brea
 &ensp;[[You need to get home -> 5:00]]
 
 
+:: Use alarm {"position":"1500,1200","size":"100,100"}
+(bg: black)[19:09] <!--Time yippeeee-->
+(set: $JanPhone to true)
+
+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[You suddenly remember the alarm you got earlier today!]
+
+(after: 3s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[With your other hand, you quickly grab it out of your pocket and set it off in the man's ear. He yells and backs away, slamming his hands over his ears.]
+
+(after: 7s)+(box:"XXX===")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #AEEB7C)+(transition: "fade")[$JanColor[Holy shit good thinking! We should go though, quick!]]
+
+(after: 10s)+(align:"==>")+(box: "===XXX")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #407EE3)+(transition: "fade")[$JuneColor[Yeah right...listen I know you have your phone back but I can't just let you go back through all this.]]
+
+(after: 14s)+(align:"==>")+(box: "===XXX")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #407EE3)+(transition: "fade")[$JuneColor[I have a matteress I can set up on my bedroom floor.]]
+
+(after: 17s)+(box:"XXX===")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: white)+(bg: #AEEB7C)+(transition: "fade")[$JanColor[Are you sure? Thank you so much, now we really should go and turn that alarm off my ears are ringing!]]
+
+(after: 22s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[You both run off and blend back into a small group of bystanders recording the [[flames and destruction. ->Luas Fire]]]
 
 
 :: Wait with Jan [Stall] {"position":"900,350","size":"100,100"}
@@ -230,6 +487,54 @@ You mull it over and choose to just hang out with $JanColor[Jan] for a while bef
 :: StoryStylesheet [stylesheet]
 tw-story{
   font-size: 18px;
+}
+
+tw-story[tags~="Bus"] {
+  background-image:url("https://i.imgur.com/7jjqS6Q.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: repeat;
+  background-attachment: fixed;
+}
+
+tw-story[tags~="Foot"] {
+  background-image:url("https://i.imgur.com/SalmpUK.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: repeat;
+  background-attachment: fixed;
+}
+
+tw-story[tags~="LuasFire"] {
+  background-image:url("https://i.imgur.com/StbF6zz.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: repeat;
+  background-attachment: fixed;
+}
+
+tw-story[tags~="Car"] {
+  background-image:url("https://i.imgur.com/ykVy4cS.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: repeat;
+  background-attachment: fixed;
+}
+
+tw-story[tags~="6:20"] {
+  background-image:url("https://i.imgur.com/7mNjaka.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+tw-story[tags~="Moore"] {
+  background-image:url("https://i.imgur.com/9cIBY7X.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
 
 tw-story[tags~="1:30pm"] {
@@ -275,7 +580,7 @@ tw-story[tags~="Phone"] {
 
 tw-link{
   color: pink;
-  font-size: 25px;
+  font-size: 22px;
 }
 
 tw-sidebar{
