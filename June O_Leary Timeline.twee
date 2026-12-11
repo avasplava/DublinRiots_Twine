@@ -19,6 +19,26 @@ June O'Leary Timeline
 }
 
 
+:: \ 5:00 {"position":"1300,500","size":"100,100"}
+(bg: black)[17:00] <!--Time yippeeee-->
+
+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[The drumming in your chest becomes so intense you can feel it thumping in your ears.]
+(after: 4s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[You attempt to gather your senses as you exit the shop and start walking towards Moore Street.]
+
+(after: 9s)+(align:"=><=")+(box: "=XXXX=")+(corner-radius: 25)+(border: "solid")+(border-size: 8)+(border-color: grey)+(bg: #407EE3)+(transition: "fade")[$JuneColor[Surely I can sneak by past the Spire while they're distracted, it'll only be a small crowd I reckon]]
+
+(after: 15s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[You turn down Moore Street, betting on the fact that there won't be many people at the Spire before the meetup time.]
+
+(after: 20s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[The hope you had before quickly dissipates as you hear roars and commotion towards where the Spire would be. (after: 25s)[Shit.]]
+
+(after: 28s)+(align:"=><=")+(box: "=XXXX=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[Anti-immigration demonstrators have already gathered at Parnell Street and are slowly making their way down O'Connell Street.
+The Gardai have started to set up more cordons and blockades, so you decide that it's best to turn back and wait it out.]
+
+
+(after: 1s)+(align: "=><=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[[[You slink past a group of people and escape the Luas. ->5:42pm]]]
+
+
+
 :: 1:30pm [1:30pm] {"position":"700,200","size":"100,100"}
 (bg: black)[13:30] <!--Time yippeeee-->
 //(align:"=><=")+(transition: "rumble")+(transition-time: 1s)[`*Ring Ring*`]//
@@ -51,6 +71,10 @@ I love you, see you soon!]]
 (t8n:"fade")+(t8n-delay:1s)+(align: "=><=")[ [[She hangs up]] ]
 
 
+:: 5:42pm {"position":"1400,700","size":"100,100"}
+
+
+
 :: Head to class [Class] {"position":"650,550","size":"100,100"}
 (bg: black)[14:00] <!--Time yippeeee-->
 (align:"=><=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[You walk into the lecture hall just on time; your favourite seat is still available thankfully. ]
@@ -69,28 +93,6 @@ problem solved!]
 (after: 1s)+(align: "=><=")+(bg: black)[[[The lecturer arrives and the class quietens down, class commences ->Luas]]]
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 :: Luas [Luas] {"position":"900,525","size":"100,100"}
 (bg: black)[16:34] <!--Time yippeeee-->
 (align:"=><=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[As you wait on the Luas, it suddenly starts to slow down around the Parnell Monument...which is a bit strange.]
@@ -102,11 +104,6 @@ problem solved!]
 (after: 20s)+(align:"=><=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[Just as soon as you start to decompress properly, the Luas rattles and begins to reverse up Parnell Street, allowing everyone on board to disembark just past the Rotunda Hospital.]
 
 (after: 1s)+(align: "=><=")+(border: "double")+(border-size: 4)+(border-color: grey)+(bg: #565157)+(transition: "fade")[[[You slink past a group of people and escape the Luas. ->Twitter Plan]]]
-
-
-
-:: Open {"position":"1300,300","size":"100,100"}
-
 
 
 :: She hangs up [1:30pm] {"position":"700,350","size":"100,100"}
@@ -134,8 +131,6 @@ Do you want to wait with me to get a bag?]]
 (t8n:"fade")+(t8n-delay:1s)[ [[Head to class]] ]
 
 
-
-
 :: Start {"position":"500,200","size":"100,100"}
 #(align:"=><=")+(box:"=XXX=")[The Riot]
 On the 23rd of November, 2023, a huge riot broke out in Dublin which lead to various horrific acts of arson, assaults, vandalism and looting throughout the city centre.
@@ -160,17 +155,15 @@ On the 23rd of November, 2023, a huge riot broke out in Dublin which lead to var
  <!--For a later choice-->
 
 
-:: Twitter Plan [Phone] {"position":"1100,450","size":"100,100"}
+:: Twitter Plan [Phone] {"position":"1100,500","size":"100,100"}
 (border: "double")+(border-size: 4)+(border-color: grey)+(bg: #1B1B1C)+(transition: "fade")[The murmur of the passengers dies down as you retreat from the tram, your skin becoming enveloped by the frigid air.]
 
 (border: "double")+(border-size: 4)+(border-color: grey)+(bg: #1B1B1C)+(transition: "fade")[You duck into a nearby shop and reach for your phone to check the time.
 The bus won't be leaving for at least another thirty minutes, so you take a breather and catch up on some missed messages.]
 
 
-(after: 1s)+(text-color: black)+(align: "=><=")+(box: "==X==", 15)+(border: "ridge")+(border-size: 8)+(border-color: black)+(bg: white)+(transition: "fade")[(text-size: 2)[16:45]
+(after: 1s)+(text-color: black)+(align: "=><=")+(box: "==X==", 11)+(border: "ridge")+(border-size: 8)+(border-color: black)+(bg: white)+(transition: "fade")[(text-size: 2)[16:45]
 (text-size: 0.8)[Thu, 23 November]
-
-
 
 
 
@@ -178,9 +171,46 @@ The bus won't be leaving for at least another thirty minutes, so you take a brea
 
 (text-size: 0.6)+(text-style: "fade-in-out")[5 New Messages!]
 
-(text-size: 0.7)[ [[Open]] ]]
-
+(text-size: 0.6)[ [[Unlock]] ]]
 <!--Queue the scrolling text soon!-->
+
+
+:: Unlock {"position":"1200,300","size":"100,100"}
+##&ensp;(bg:(gradient: 343, 0,#ffffff,0,#888888,0.0051,#e61919,0.4825,#e68019,1,#e619e5,1,#ffffff))[Instakilo]
+
+(enchant:?passage,(text-colour: white)+(bg: #242324))
+(text-style: "underline")+(align: "=><=")+(text-size: 1.5)[TUD Squad]
+
+//(text-size: 0.7)[12:13]// 
+&ensp;Chase_06: This assignment is kicking my ass oml 
+
+//(text-size: 0.7)[12:21]// 
+&ensp;FlameMarshall: bro fr i dont think i can get it done before i head to the george latr 
+
+//(text-size: 0.7)[13:07]//
+&ensp;Skye: Maybe if you got off the phone it'd be done {crying emoji} 
+
+
+//(text-size: 0.7)[3:57]// 
+&ensp;Rubble: Anyone hopping on fortnite ltr? 
+
+
+//(text-size: 0.7)[4:45]// 
+&ensp;Zuma: Omg guys look what was just posted on Twitter... 
+
+
+&emsp;&emsp;No excuses, everyone out. 
+
+&emsp;&emsp;Enough is enough. #IrelandIsFull 
+    
+
+&ensp;Zuma: There was a voice recording as well of some lad planning to meet up at the spire at 7, fucking mental. 
+
+&ensp;Zuma: Going around telling others to kill whoever, proper freak. 
+
+
+&ensp;[[You need to get home -> 5:00]]
+
 
 
 
@@ -199,7 +229,7 @@ You mull it over and choose to just hang out with $JanColor[Jan] for a while bef
 
 :: StoryStylesheet [stylesheet]
 tw-story{
-  font-size: 20px;
+  font-size: 18px;
 }
 
 tw-story[tags~="1:30pm"] {
